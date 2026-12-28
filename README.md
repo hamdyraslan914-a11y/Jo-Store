@@ -1,1 +1,1 @@
-# Jo-Store
+# diamondhost-eg
